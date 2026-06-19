@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging / build artifacts
+*.egg-info/
+build/
+dist/
+wheelhouse/
+
+# Test, type-checker, linter, and formatter caches
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.pyre/
+.ruff_cache/
+.tox/
+.nox/
+.ipynb_checkpoints/
+
+# Virtual environments and local environment files
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editor / OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Experiment outputs, logs, and tracking stores
+outputs/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+*.log
+
+# Model checkpoints and exported weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Local datasets and large generated assets
+/data/
+/datasets/
+/artifacts/
