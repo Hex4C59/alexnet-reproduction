@@ -40,6 +40,9 @@ ENV/
 .DS_Store
 Thumbs.db
 
+# Local agent instructions
+AGENTS.md
+
 # Experiment outputs, logs, and tracking stores
 outputs/
 runs/

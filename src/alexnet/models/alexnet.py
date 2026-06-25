@@ -37,24 +37,6 @@ class AlexNet(nn.Module):
               nn.Linear(4096, num_classes),
           )
 
-        self._initialize_weights()
-
-    def _initialize_weights(self):
-        one_bias_layers = {
-            self.features[4],
-            self.features[10],
-            self.features[12],
-            self.classifier[1],
-            self.classifier[4],
-        }
-
-        for module in self.modules():
-            if isinstance(module, (nn.Conv2d, nn.Linear)):
-                nn.init.normal_(module.weight, mean=0.0, std=0.01)
-                if module.bias is not None:
-                    bias_value = 1.0 if module in one_bias_layers else 0.0
-                    nn.init.constant_(module.bias, bias_value)
-        
     def forward(self, x):
         x = self.features(x)
         x = torch.flatten(x, 1)
